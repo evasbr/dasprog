@@ -4,6 +4,6 @@
 using namespace std;
 
 int main () {
-    cout << "Hello world" << endl;
+    cout << "Hello we a" << endl;
     return 0;
 }
